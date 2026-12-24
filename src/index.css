@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/*
+  SITE COLOURS - change the hex values in :root.
+  In VS Code, hover a hex value or click the little colour square to open the colour picker.
+*/
+:root {
+  /* Palette: cool navy-charcoal neutrals + one warm amber accent (complementary).
+     60% page background, 30% navbar/text, 10% accent. */
+
+  /* Page */
+  --page-bg: #131722;
+  --page-text: #a9b1c3;
+  --heading: #f3f5f9;
+
+  /* Navbar (the logo uses these two colours too) */
+  --nav-bg: #0c0f17;
+  --nav-text: #e6e9f0;
+  --nav-border: #1f2533;
+
+  /* Accent: active link underline, highlights */
+  --accent: #f5a524;
+
+  /* Footer */
+  --footer-bg: #0c0f17;
+  --footer-text: #6b7488;
+  --footer-border: #1f2533;
+
+  /* Social icon hover colours */
+  --youtube: #ff4d4d;
+  --instagram: #f472b6;
+  --tiktok: #5eead4;
+}
+
+/* Turns the colours above into Tailwind classes: bg-nav-bg, text-heading, border-nav-border, ... */
+@theme inline {
+  --color-page-bg: var(--page-bg);
+  --color-page-text: var(--page-text);
+  --color-heading: var(--heading);
+  --color-nav-bg: var(--nav-bg);
+  --color-nav-text: var(--nav-text);
+  --color-accent: var(--accent);
+  --color-nav-border: var(--nav-border);
+  --color-footer-bg: var(--footer-bg);
+  --color-footer-text: var(--footer-text);
+  --color-footer-border: var(--footer-border);
+  --color-youtube: var(--youtube);
+  --color-instagram: var(--instagram);
+  --color-tiktok: var(--tiktok);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-page-bg text-page-text antialiased;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl font-extrabold tracking-tight text-heading mb-4;
+  }
+
+  h2 {
+    @apply text-2xl font-bold text-heading mb-3;
+  }
+
+  p {
+    @apply text-page-text leading-relaxed;
+  }
+}
