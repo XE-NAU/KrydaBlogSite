@@ -9,20 +9,12 @@
      60% page background, 30% navbar/text, 10% accent. */
 
   /* Page */
-<<<<<<< HEAD
-  --page-bg: #777777;
-=======
   --page-bg: #30333d;
->>>>>>> csschange
   --page-text: #a9b1c3;
   --heading: #f3f5f9;
 
   /* Navbar (the logo uses these two colours too) */
-<<<<<<< HEAD
-  --nav-bg: #2646a0;
-=======
   --nav-bg: #474b55;
->>>>>>> csschange
   --nav-text: #e6e9f0;
   --nav-border: #1f2533;
 
@@ -30,11 +22,7 @@
   --accent: #f5a524;
 
   /* Footer */
-<<<<<<< HEAD
-  --footer-bg: #03091b;
-=======
   --footer-bg: #404144;
->>>>>>> csschange
   --footer-text: #6b7488;
   --footer-border: #1f2533;
 
